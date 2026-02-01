@@ -1,0 +1,19 @@
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\obj\Debug\net10.0-windows\Mapi Reader_MarkupCompile.cache
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\obj\Debug\net10.0-windows\Mapi Reader.g.resources
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\obj\Debug\net10.0-windows\Mapi Reader.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\obj\Debug\net10.0-windows\Mapi Reader.AssemblyInfoInputs.cache
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\obj\Debug\net10.0-windows\Mapi Reader.AssemblyInfo.cs
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\obj\Debug\net10.0-windows\Mapi Reader.csproj.CoreCompileInputs.cache
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\bin\Debug\net10.0-windows\Mapi Reader.exe
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\bin\Debug\net10.0-windows\Mapi Reader.deps.json
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\bin\Debug\net10.0-windows\Mapi Reader.runtimeconfig.json
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\bin\Debug\net10.0-windows\Mapi Reader.dll
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\bin\Debug\net10.0-windows\Mapi Reader.pdb
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\obj\Debug\net10.0-windows\Mapi Reader.dll
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\obj\Debug\net10.0-windows\refint\Mapi Reader.dll
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\obj\Debug\net10.0-windows\Mapi Reader.pdb
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\obj\Debug\net10.0-windows\Mapi Reader.genruntimeconfig.cache
+C:\Users\arson\Documents\Code\Mapi Reader\Mapi Reader\obj\Debug\net10.0-windows\ref\Mapi Reader.dll
